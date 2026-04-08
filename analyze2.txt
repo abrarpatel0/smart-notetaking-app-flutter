@@ -1,0 +1,33 @@
+Analyzing note taking app...                                    
+
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\screens\add_note_screen.dart:21:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\add_note_screen.dart:158:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\note_detail_screen.dart:231:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\note_detail_screen.dart:243:61 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\translation_service.dart:12:7 - avoid_print
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\utils\theme.dart:21:16 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\utils\theme.dart:25:45 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\utils\theme.dart:47:16 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\utils\theme.dart:51:45 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\widgets\color_picker.dart:23:36 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\widgets\color_picker.dart:26:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\color_picker.dart:43:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\search_bar.dart:15:47 - deprecated_member_use
+  error - Target of URI hasn't been generated: 'file:///C:/Users/dell/Desktop/note%20taking%20app/smart_notes/lib/models/note_model.g.dart' - smart_notes\lib\models\note_model.dart:3:6 - uri_has_not_been_generated
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - smart_notes\lib\screens\add_note_screen.dart:21:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - smart_notes\lib\screens\add_note_screen.dart:158:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - smart_notes\lib\screens\note_detail_screen.dart:231:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - smart_notes\lib\screens\note_detail_screen.dart:243:61 - deprecated_member_use
+  error - The method 'NoteAdapter' isn't defined for the type 'StorageService' - smart_notes\lib\services\storage_service.dart:12:26 - undefined_method
+   info - Don't invoke 'print' in production code - smart_notes\lib\services\translation_service.dart:12:7 - avoid_print
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - smart_notes\lib\utils\theme.dart:21:16 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - smart_notes\lib\utils\theme.dart:25:45 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - smart_notes\lib\utils\theme.dart:47:16 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - smart_notes\lib\utils\theme.dart:51:45 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - smart_notes\lib\widgets\color_picker.dart:23:36 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - smart_notes\lib\widgets\color_picker.dart:26:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - smart_notes\lib\widgets\color_picker.dart:43:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - smart_notes\lib\widgets\search_bar.dart:15:47 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+29 issues found. (ran in 21.8s)
