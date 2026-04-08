@@ -1,4 +1,4 @@
-﻿📝 Smart Notes App (Flutter)
+📝 Smart Notes App (Flutter)
 
 A simple and efficient Note-Taking Mobile Application built using Flutter. This app allows users to create, manage, and organize notes with a clean and user-friendly interface.
 
@@ -36,11 +36,7 @@ flutter run
 📌 Requirements
 Flutter SDK (latest recommended)
 Dart SDK
-Android Studio / VS Code
-Emulator or Physical Device
-📸 Screenshots (Optional)
-
-Add screenshots here if you want (recommended for GitHub projects)
+Android Studio
 
 🔧 Future Improvements
 🔐 User Authentication (Firebase)
